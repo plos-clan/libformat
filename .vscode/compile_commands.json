@@ -1,0 +1,11 @@
+[
+{
+  "directory": "/home/archlinux/libformat",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-target", "x86_64-linux-gnu", "-o", "build/.objs/libformat/linux/x86_64/src/abi.cpp.o", "src/abi.cpp"],
+  "file": "src/abi.cpp"
+},
+{
+  "directory": "/home/archlinux/libformat",
+  "arguments": ["/usr/bin/gcc", "-c", "-m64", "-target", "x86_64-linux-gnu", "-o", "build/.objs/libformat/linux/x86_64/src/example.cpp.o", "src/example.cpp"],
+  "file": "src/example.cpp"
+}]
